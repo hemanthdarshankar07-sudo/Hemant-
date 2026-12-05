@@ -12,8 +12,7 @@ transactions = []
 
 print("Account should contain at least minimum balance of 2,000")
 print("====== ATM starting =======")
-
-
+#defining the function as atm to make work easier than usual 
 def atm(account):
     while True:
         print("======== choose accordingly =======")
@@ -100,9 +99,7 @@ def atm(account):
 
         else:
             print("Please enter an option correctly (only 1 to 6)")
-
-
-while True:
+# checking the account number and matching with pin or password to keep the things safer and private....
     try:
         account_number = int(input("Enter your account number: "))
     except ValueError:
@@ -114,7 +111,7 @@ while True:
         continue
     else:
         print("Account number found. Please enter your PIN to continue.")
-
+# using for loop to implement the limited number of wrong password....
         for i in range(attempts):
             try:
                 entered_pin = int(input("Enter your PIN: "))
